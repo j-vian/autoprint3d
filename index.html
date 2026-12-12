@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoPrint 3D</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="iframely player" type="text/html" href="https://USERNAME.github.io/autoprint3d/" media="(aspect-ratio: 16/9)">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path fill="#F26B21" d="M4 4h24v4H4zM4 16h24v4H4z"/><path fill="#fff" d="M4 10h24v4H4zM4 22h24v4H4z"/></svg>AutoPrint 3D</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="icon" aria-hidden="true">menu</span>Menu</button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#home" data-link="home">Home</a>
+        <a href="#about" data-link="about">About Us</a>
+        <a href="#products" data-link="products">Products &amp; Services</a>
+        <a href="#pricing" data-link="pricing">Pricing</a>
+        <a href="#order" data-link="order">How to Order</a>
+        <a href="#contact" data-link="contact">Contact</a>
+        <a class="btn btn-primary" href="#quote" data-link="quote">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+  <!-- HOME -->
+  <div class="view" data-view="home" data-title="Home">
+    <section class="section white">
+      <div class="container hero">
+        <div>
+          <h1>Upload your design. Get your quote. Collect on campus.</h1>
+          <p class="lead">3D printing for engineering students and makers at RM0.30 per gram, with a minimum order of 100 g.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#quote">Get a Quote</a>
+            <a class="btn btn-outline" href="#order">How to Order</a>
+          </div>
+        </div>
+        <figure>
+          <img src="images/hero.jpg" alt="Desktop 3D printer printing an engineering part beside filament spools">
+          <figcaption>Illustrative image</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container">
+        <h2>Built for fast, reliable prototyping</h2>
+        <div class="grid cols-3">
+          <article class="card lift">
+            <h3><span class="icon accent" aria-hidden="true">bolt</span>Instant quoting</h3>
+            <p>Upload your STL or STEP file and see a clear price without waiting for a manual reply.</p>
+          </article>
+          <article class="card lift">
+            <h3><span class="icon accent" aria-hidden="true">fact_check</span>Printability check</h3>
+            <p>Your model is checked for slicing errors and thin walls before you pay, to help prevent failed prints.</p>
+          </article>
+          <article class="card lift">
+            <h3><span class="icon accent" aria-hidden="true">school</span>Campus pickup</h3>
+            <p>Collect your finished parts at the UMPSA Pekan or Gambang campus.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section white reveal">
+      <div class="container">
+        <h2>How it works</h2>
+        <div class="grid cols-4">
+          <article class="card tinted">
+            <h3><span class="icon navy" aria-hidden="true">upload_file</span>1. Upload</h3>
+            <p>Send your STL or STEP model through the website.</p>
+          </article>
+          <article class="card tinted">
+            <h3><span class="icon navy" aria-hidden="true">rule</span>2. Check</h3>
+            <p>The file is checked for wall thickness and slicing problems.</p>
+          </article>
+          <article class="card tinted">
+            <h3><span class="icon navy" aria-hidden="true">request_quote</span>3. Quote</h3>
+            <p>Review your price and confirm the order.</p>
+          </article>
+          <article class="card tinted">
+            <h3><span class="icon navy" aria-hidden="true">inventory_2</span>4. Collect</h3>
+            <p>Pick up your parts on campus.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container">
+        <h2>Who we serve</h2>
+        <div class="grid cols-3">
+          <article class="card">
+            <h3><span class="icon navy" aria-hidden="true">engineering</span>Final-year project teams</h3>
+            <p>Capstone, IDP and SDP students building brackets, housings and prototypes on a student budget.</p>
+          </article>
+          <article class="card">
+            <h3><span class="icon navy" aria-hidden="true">build</span>Makers and hobbyists</h3>
+            <p>Turn your CAD designs into physical parts without owning a 3D printer.</p>
+          </article>
+          <article class="card">
+            <h3><span class="icon navy" aria-hidden="true">memory</span>Small hardware developers</h3>
+            <p>Iterate on enclosures, sensor mounts and low-volume test parts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section band reveal">
+      <div class="container band-inner">
+        <div>
+          <h2>Ready to print your prototype?</h2>
+          <p>Upload your STL or STEP file to check it and get a price.</p>
+        </div>
+        <a class="btn btn-primary" href="#quote">Get a Quote</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ABOUT US -->
+  <div class="view" data-view="about" data-title="About Us" hidden>
+    <section class="section white">
+      <div class="container">
+        <h1>About AutoPrint 3D</h1>
+        <p class="lead">AutoPrint 3D is a cloud-based 3D printing and rapid prototyping platform that replaces manual quoting and order handling with a simple online process.</p>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container">
+        <h2>The problem we solve</h2>
+        <div class="grid cols-3">
+          <article class="card">
+            <h3><span class="icon accent" aria-hidden="true">schedule</span>Slow manual quotes</h3>
+            <p>Waiting for message replies delays projects when deadlines are tight.</p>
+          </article>
+          <article class="card">
+            <h3><span class="icon accent" aria-hidden="true">payments</span>Unclear pricing</h3>
+            <p>Students need to know the price before committing to an order.</p>
+          </article>
+          <article class="card">
+            <h3><span class="icon accent" aria-hidden="true">error</span>Failed prints</h3>
+            <p>Unchecked models waste time, money and filament.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section white reveal">
+      <div class="container">
+        <h2>Vision and mission</h2>
+        <div class="grid cols-2">
+          <article class="card tinted big">
+            <h3><span class="icon accent" aria-hidden="true">visibility</span>Vision</h3>
+            <p>To be the most accessible rapid prototyping service for student innovators.</p>
+          </article>
+          <article class="card tinted big">
+            <h3><span class="icon accent" aria-hidden="true">flag</span>Mission</h3>
+            <p>To make 3D printing fast, affordable and transparent through automated quoting, file checking and convenient campus collection.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container">
+        <h2>Our objectives</h2>
+        <div class="grid cols-3">
+          <article class="card">
+            <h3><span class="icon navy" aria-hidden="true">check_circle</span>Clear pricing</h3>
+            <p>Give customers a clear price before they order.</p>
+          </article>
+          <article class="card">
+            <h3><span class="icon navy" aria-hidden="true">verified</span>Fewer failed prints</h3>
+            <p>Reduce failed prints through file checks.</p>
+          </article>
+          <article class="card">
+            <h3><span class="icon navy" aria-hidden="true">savings</span>Affordable prototyping</h3>
+            <p>Provide affordable, campus-friendly prototyping.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section band reveal">
+      <div class="container">
+        <article class="card">
+          <h3><span class="icon accent" aria-hidden="true">recycling</span>Sustainability and SDG 12</h3>
+          <p>AutoPrint 3D supports Sustainable Development Goal 12 (Responsible Consumption and Production) by checking models before printing, which reduces filament waste from failed prints.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- PRODUCTS AND SERVICES -->
+  <div class="view" data-view="products" data-title="Products &amp; Services" hidden>
+    <section class="section white">
+      <div class="container">
+        <h1>Products &amp; Services</h1>
+        <p class="lead">3D printing, printability checks and campus collection for engineering prototypes and functional parts.</p>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container">
+        <h2>Our services</h2>
+        <div class="grid cols-2">
+          <article class="card lift">
+            <h3><span class="icon accent" aria-hidden="true">deployed_code</span>Custom 3D printing</h3>
+            <p>On-demand FDM printing from your STL or STEP files for one-off parts, brackets and assemblies.</p>
+          </article>
+          <article class="card lift">
+            <h3><span class="icon accent" aria-hidden="true">precision_manufacturing</span>Rapid prototyping for projects</h3>
+            <p>Support for Capstone, IDP and SDP builds and independent hardware iterations.</p>
+          </article>
+          <article class="card lift">
+            <h3><span class="icon accent" aria-hidden="true">fact_check</span>Printability check</h3>
+            <p>Inspection for wall thickness and slicing errors before you pay.</p>
+          </article>
+          <article class="card lift">
+            <h3><span class="icon accent" aria-hidden="true">local_shipping</span>Campus pickup and delivery</h3>
+            <p>Free self-collection at Pekan or Gambang, or delivery by a campus runner.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section white reveal">
+      <div class="container">
+        <h2>What makes us different</h2>
+        <div class="grid cols-4">
+          <article class="card tinted">
+            <h3><span class="icon navy" aria-hidden="true">bolt</span>Instant cloud quoting</h3>
+            <p>No waiting for a manual price reply.</p>
+          </article>
+          <article class="card tinted">
+            <h3><span class="icon navy" aria-hidden="true">verified_user</span>Errors found early</h3>
+            <p>Problems are flagged before payment.</p>
+          </article>
+          <article class="card tinted">
+            <h3><span class="icon navy" aria-hidden="true">sell</span>Student-friendly price</h3>
+            <p>A flat rate of RM0.30 per gram.</p>
+          </article>
+          <article class="card tinted">
+            <h3><span class="icon navy" aria-hidden="true">schedule</span>24/7 web submission</h3>
+            <p>Upload your design at any time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container">
+        <h2>Materials and specifications</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Specification</th><th scope="col">Details</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Materials</th><td><span class="tbc">[TBC: materials]</span></td></tr>
+              <tr><th scope="row">Colours</th><td><span class="tbc">[TBC: colours]</span></td></tr>
+              <tr><th scope="row">Maximum print size</th><td><span class="tbc">[TBC: maximum print size]</span></td></tr>
+              <tr><th scope="row">Layer height</th><td><span class="tbc">[TBC: layer height]</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="section white reveal">
+      <div class="container">
+        <h2>Sample prints</h2>
+        <p class="note">Illustrative examples of parts you could order.</p>
+        <div class="grid cols-4">
+          <article class="card sample lift">
+            <img src="images/bracket.jpg" alt="Example 3D printed mounting bracket">
+            <div><h3>Mounting bracket</h3><p>Structural bracket for robotics or frames.</p></div>
+          </article>
+          <article class="card sample lift">
+            <img src="images/enclosure.jpg" alt="Example 3D printed sensor enclosure">
+            <div><h3>Sensor enclosure</h3><p>Vented housing for microcontroller projects.</p></div>
+          </article>
+          <article class="card sample lift">
+            <img src="images/gear.jpg" alt="Example 3D printed spur gear">
+            <div><h3>Spur gear</h3><p>Functional gear for mechanical drives.</p></div>
+          </article>
+          <article class="card sample lift">
+            <img src="images/servo.jpg" alt="Example 3D printed servo mount">
+            <div><h3>Servo mount</h3><p>Lightweight joint for competition builds.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+
+    <!-- PRICING -->
+  <div class="view" data-view="pricing" data-title="Pricing" hidden>
+    <section class="section white">
+      <div class="container">
+        <h1>Transparent pricing</h1>
+        <p class="lead">Simple weight-based pricing. See your estimate before you place an order.</p>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container split">
+        <article class="card">
+          <p>Standard FDM rate</p>
+          <p class="price">RM0.30 per gram</p>
+          <p>Minimum order 100 g (RM30.00)</p>
+          <a class="btn btn-primary full" href="#quote">Get a Quote</a>
+        </article>
+        <div>
+          <h3>Example price estimates</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Part weight</th><th scope="col">Estimated price</th></tr></thead>
+              <tbody>
+                <tr><td>100 g (minimum order)</td><td>RM30.00</td></tr>
+                <tr><td>150 g</td><td>RM45.00</td></tr>
+                <tr><td>250 g</td><td>RM75.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section white reveal">
+      <div class="container">
+        <h2>Collection options</h2>
+        <div class="grid cols-2">
+          <article class="card tinted">
+            <h3><span class="icon accent" aria-hidden="true">school</span>Campus self-collection</h3>
+            <p>Free. Pick up your prints at the UMPSA Pekan or Gambang campus.</p>
+          </article>
+          <article class="card tinted">
+            <h3><span class="icon accent" aria-hidden="true">directions_bike</span>Campus runner delivery</h3>
+            <p>Delivery to your campus building or hostel.</p>
+            <p><span class="tbc">[TBC: delivery fee by location]</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container">
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details class="card" open>
+            <summary>How is the price calculated?</summary>
+            <p>RM0.30 per gram of estimated material weight, with a minimum order of 100 g (RM30.00).</p>
+          </details>
+          <details class="card">
+            <summary>What files are accepted?</summary>
+            <p>STL and STEP files.</p>
+          </details>
+          <details class="card">
+            <summary>How long does printing take?</summary>
+            <p><span class="tbc">[TBC: turnaround time]</span></p>
+          </details>
+          <details class="card">
+            <summary>How do I pay?</summary>
+            <p><span class="tbc">[TBC: payment methods]</span></p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- HOW TO ORDER -->
+  <div class="view" data-view="order" data-title="How to Order" hidden>
+    <section class="section white">
+      <div class="container">
+        <h1>How to Order</h1>
+        <p class="lead">From uploading your 3D model to collecting your finished part in six steps.</p>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container split wide-left">
+        <div>
+          <h2>Order process</h2>
+          <ol class="steps">
+            <li class="card"><h3>Upload STL or STEP file</h3><p>Choose your 3D CAD file on the quote page.</p></li>
+            <li class="card"><h3>Automated printability check</h3><p>Your model is checked for wall thickness and slicing errors before payment.</p></li>
+            <li class="card"><h3>Review price quote</h3><p>Check the weight, the RM0.30 per gram rate and your collection option.</p></li>
+            <li class="card"><h3>Confirm order and pay</h3><p><span class="tbc">[TBC: payment methods]</span></p></li>
+            <li class="card"><h3>Printing</h3><p><span class="tbc">[TBC: turnaround time]</span></p></li>
+            <li class="card"><h3>Collect or receive delivery</h3><p>Collect free at Pekan or Gambang, or choose campus runner delivery.</p></li>
+          </ol>
+        </div>
+        <article class="card">
+          <h3><span class="icon accent" aria-hidden="true">checklist</span>Before you upload</h3>
+          <ul class="checklist">
+            <li>File exported in STL or STEP format</li>
+            <li>Correct units (millimetres recommended)</li>
+            <li><span class="tbc">[TBC: minimum wall thickness]</span></li>
+          </ul>
+          <a class="btn btn-primary full" href="#quote">Start Your Quote</a>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- GET A QUOTE -->
+  <div class="view" data-view="quote" data-title="Get a Quote" hidden>
+    <section class="section white">
+      <div class="container">
+        <h1>Get a Quote</h1>
+        <p class="notice"><strong>Prototype demo.</strong> No file is sent and no order is placed.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container split wide-left">
+        <form id="quote-form" class="card">
+          <p class="label">3D model file (.STL, .STEP)</p>
+          <div id="drop-zone" class="drop-zone">
+            <p>Drag and drop your file here</p>
+            <p id="file-note">Sample loaded: bracket.stl</p>
+            <label class="btn btn-outline">Choose File
+              <input id="file-input" class="sr-only" type="file" accept=".stl,.step,.stp">
+            </label>
+          </div>
+          <label class="label" for="weight">Estimated weight (grams)</label>
+          <input id="weight" type="number" min="1" step="1" value="150" required>
+          <p>Minimum order 100 g (RM30.00). Rate: RM0.30 per gram.</p>
+          <fieldset>
+            <legend class="label">Collection option</legend>
+            <label class="choice"><input type="radio" name="collection" value="self" checked> Self-collection (free)</label>
+            <label class="choice"><input type="radio" name="collection" value="runner"> Runner delivery (fee to be confirmed)</label>
+          </fieldset>
+        </form>
+        <div>
+          <article class="card">
+            <h3>Quote summary</h3>
+            <dl class="summary" aria-live="polite">
+              <div><dt>File name</dt><dd id="sum-file">bracket.stl</dd></div>
+              <div><dt>Printability status</dt><dd>Passed (demo)</dd></div>
+              <div><dt>Weight</dt><dd id="sum-weight">150 g</dd></div>
+              <div><dt>Rate</dt><dd>RM0.30/g</dd></div>
+              <div><dt>Delivery fee</dt><dd id="sum-delivery">Free</dd></div>
+              <div class="total"><dt>Total</dt><dd id="sum-total">RM45.00</dd></div>
+            </dl>
+            <button class="btn btn-primary full" type="submit" form="quote-form">Place Demo Order</button>
+          </article>
+          <div id="quote-done" class="card done" role="status" hidden>
+            <h3>Demo order received.</h3>
+            <p id="quote-done-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="view" data-view="contact" data-title="Contact" hidden>
+    <section class="section white">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p class="lead">Questions about your model, materials or campus collection? Send us a message.</p>
+      </div>
+    </section>
+    <section class="section reveal">
+      <div class="container split wide-left">
+        <div>
+          <form id="contact-form" class="card">
+            <h3>Send a message</h3>
+            <p class="notice">Demo form: messages are not sent yet.</p>
+            <label class="label" for="c-name">Name</label>
+            <input id="c-name" type="text" autocomplete="name" required>
+            <label class="label" for="c-email">Email</label>
+            <input id="c-email" type="email" autocomplete="email" required>
+            <label class="label" for="c-phone">Phone (optional)</label>
+            <input id="c-phone" type="tel" autocomplete="tel">
+            <label class="label" for="c-message">Message</label>
+            <textarea id="c-message" rows="4" required></textarea>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+          <div id="contact-done" class="card done" role="status" hidden>
+            <h3>Demo complete.</h3>
+            <p>Your form was filled in correctly. Nothing was sent.</p>
+          </div>
+        </div>
+        <div class="stack">
+          <article class="card"><h3><span class="icon accent" aria-hidden="true">mail</span>Email</h3><span class="tbc">[TBC: email]</span></article>
+          <article class="card"><h3><span class="icon accent" aria-hidden="true">chat</span>WhatsApp</h3><span class="tbc">[TBC: WhatsApp number]</span></article>
+          <article class="card"><h3><span class="icon accent" aria-hidden="true">share</span>Social media</h3><span class="tbc">[TBC: Instagram/TikTok]</span></article>
+          <article class="card"><h3><span class="icon accent" aria-hidden="true">location_on</span>Pickup location</h3><span class="tbc">[TBC: pickup location]</span></article>
+          <article class="card"><h3><span class="icon accent" aria-hidden="true">schedule</span>Operating hours</h3><span class="tbc">[TBC: operating hours]</span></article>
+        </div>
+      </div>
+    </section>
+  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path fill="#F26B21" d="M4 4h24v4H4zM4 16h24v4H4z"/><path fill="#fff" d="M4 10h24v4H4zM4 22h24v4H4z"/></svg>AutoPrint 3D</a>
+        <p>Web-based 3D printing and rapid prototyping for UMPSA students, makers and hardware developers.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#home" data-link="home">Home</a>
+        <a href="#about" data-link="about">About Us</a>
+        <a href="#products" data-link="products">Products &amp; Services</a>
+        <a href="#pricing" data-link="pricing">Pricing</a>
+        <a href="#order" data-link="order">How to Order</a>
+        <a href="#contact" data-link="contact">Contact</a>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <p><span class="tbc">[TBC: email address]</span></p>
+        <p><span class="tbc">[TBC: phone / WhatsApp]</span></p>
+        <p><span class="tbc">[TBC: campus pickup point]</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
